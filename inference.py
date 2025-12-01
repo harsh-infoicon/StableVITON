@@ -80,7 +80,7 @@ def main(args):
         sampler.model.batch = batch
 
         ts = torch.full((1,), 999, device=z.device, dtype=torch.long)
-        start_code = model.q_sample(z, ts)     
+        start_code = model.q_sample(z, ts)
 
         samples, _, _ = sampler.sample(
             args.denoise_steps,
